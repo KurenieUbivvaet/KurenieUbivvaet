@@ -179,7 +179,7 @@ def hero_svg(t: dict) -> str:
     for label, width in chip_data:
         chips.append(
             f'<rect x="{cx}" y="354" width="{width}" height="32" rx="16" fill="{t["a1"]}" fill-opacity="0.07" stroke="{t["a1"]}" stroke-opacity="0.35"/>'
-            f'<text x="{cx + 18}" y="375" font-family="{SANS}" font-size="12.5" font-weight="600" fill="{t["text"]}" opacity="0.92">{esc(label)}</text>'
+            f'<text x="{cx + 18}" y="375" font-family="{SANS}" font-size="13" font-weight="600" fill="{t["text"]}" opacity="0.92">{esc(label)}</text>'
         )
         cx += width + 10
 
@@ -198,21 +198,21 @@ def hero_svg(t: dict) -> str:
     for prompt, text, kind in lines:
         if kind == "cmd":
             term_lines.append(
-                f'<text x="796" y="{y}" font-family="{MONO}" font-size="12.5"><tspan fill="{t["a3"]}">$</tspan><tspan fill="{t["text"]}" dx="7">{esc(text)}</tspan></text>'
+                f'<text x="796" y="{y}" font-family="{MONO}" font-size="13.2"><tspan fill="{t["a3"]}">$</tspan><tspan fill="{t["text"]}" dx="7">{esc(text)}</tspan></text>'
             )
         elif kind == "ok":
             term_lines.append(
-                f'<text x="796" y="{y}" font-family="{MONO}" font-size="12.5" fill="{t["a3"]}">{esc(text)}</text>'
+                f'<text x="796" y="{y}" font-family="{MONO}" font-size="13.2" fill="{t["a3"]}">{esc(text)}</text>'
             )
         else:
             term_lines.append(
-                f'<text x="796" y="{y}" font-family="{MONO}" font-size="12.5" fill="{t["muted"]}">{esc(text)}</text>'
+                f'<text x="796" y="{y}" font-family="{MONO}" font-size="13.2" fill="{t["muted"]}">{esc(text)}</text>'
             )
         y += 26
     # waiting prompt with a blinking caret
     term_lines.append(
-        f'<text x="796" y="{y}" font-family="{MONO}" font-size="12.5" fill="{t["a3"]}">$</text>'
-        f'<rect class="blink" x="813" y="{y - 13}" width="8" height="15" rx="1.5" fill="{t["a1"]}"/>'
+        f'<text x="796" y="{y}" font-family="{MONO}" font-size="13.2" fill="{t["a3"]}">$</text>'
+        f'<rect class="blink" x="814" y="{y - 14}" width="8" height="16" rx="1.5" fill="{t["a1"]}"/>'
     )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
@@ -271,15 +271,15 @@ def hero_svg(t: dict) -> str:
 
   <rect x="{status_x}" y="{status_y}" width="236" height="30" rx="15" fill="{t["a3"]}" fill-opacity="0.09" stroke="{t["a3"]}" stroke-opacity="0.35"/>
   <circle class="pulse" cx="{status_x + 18}" cy="{status_y + 15}" r="4" fill="{t["a3"]}"/>
-  <text x="{status_x + 32}" y="{status_y + 19.5}" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="1.8" fill="{t["a3"]}">OPEN TO COLLABORATION</text>
+  <text x="{status_x + 32}" y="{status_y + 19.5}" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="1.7" fill="{t["a3"]}">OPEN TO COLLABORATION</text>
 
   <text x="70" y="108" font-family="{MONO}" font-size="14" fill="{t["a1"]}" opacity="0.95">@KurenieUbivvaet</text>
 
   <text x="68" y="190" font-family="{SANS}" font-size="62" font-weight="800" letter-spacing="1" fill="{t["text"]}">КУРЕНИЕ УБИВАЕТ.</text>
   <text x="68" y="258" font-family="{SANS}" font-size="62" font-weight="800" letter-spacing="1" fill="url(#accent)">ХАРДКОД — ТОЖЕ.</text>
 
-  <text x="70" y="300" font-family="{SANS}" font-size="17.5" fill="{t["muted"]}"><tspan fill="{t["text"]}" font-weight="600">Mikhail — Python-инженер.</tspan><tspan dx="5">Автоматизирую рутину, интегрирую системы</tspan></text>
-  <text x="70" y="326" font-family="{SANS}" font-size="17.5" fill="{t["muted"]}">и пишу код, который работает без меня.</text>
+  <text x="70" y="300" font-family="{SANS}" font-size="18.5" fill="{t["muted"]}"><tspan fill="{t["text"]}" font-weight="600">Mikhail — Python-инженер.</tspan><tspan dx="5">Автоматизирую рутину, интегрирую системы</tspan></text>
+  <text x="70" y="327" font-family="{SANS}" font-size="18.5" fill="{t["muted"]}">и пишу код, который работает без меня.</text>
 
   <g>{''.join(chips)}</g>
 
@@ -291,7 +291,7 @@ def hero_svg(t: dict) -> str:
     <circle cx="796" cy="77" r="4.2" fill="#FF5F57"/>
     <circle cx="812" cy="77" r="4.2" fill="#FEBC2E"/>
     <circle cx="828" cy="77" r="4.2" fill="#28C840"/>
-    <text x="852" y="81.5" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">mikhail@github — zsh</text>
+    <text x="852" y="81.5" font-family="{MONO}" font-size="12" fill="{t["muted"]}">mikhail@github — zsh</text>
     {''.join(term_lines)}
   </g>
 </g>
@@ -343,7 +343,7 @@ def project_svg(t: dict, project: dict, index: int) -> str:
         width = 28 + len(item) * 7.4
         chip_svg.append(
             f'<rect x="{cx:.1f}" y="126" width="{width:.1f}" height="28" rx="14" fill="{t["chip_fill"]}" stroke="{t["border"]}"/>'
-            f'<text x="{cx + 12:.1f}" y="144.5" font-family="{SANS}" font-size="11.5" font-weight="600" fill="{t["muted"]}">{esc(item)}</text>'
+            f'<text x="{cx + 12:.1f}" y="144.5" font-family="{SANS}" font-size="12" font-weight="600" fill="{t["muted"]}">{esc(item)}</text>'
         )
         cx += width + 10
 
@@ -374,9 +374,9 @@ def project_svg(t: dict, project: dict, index: int) -> str:
 <rect x="38" y="40" width="76" height="76" rx="19" fill="{accent}" fill-opacity="0.1" stroke="{accent}" stroke-opacity="0.35"/>
 {icon_markup(p["icon"], 76, 78, t, accent)}
 
-<text x="140" y="40" font-family="{SANS}" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="{accent}">{esc(p["label"])}</text>
-<text x="140" y="76" font-family="{SANS}" font-size="27" font-weight="700" fill="{t["text"]}">{esc(p["title"])}</text>
-<text x="140" y="106" font-family="{SANS}" font-size="15" fill="{t["muted"]}">{esc(p["desc"])}</text>
+<text x="140" y="40" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="2.2" fill="{accent}">{esc(p["label"])}</text>
+<text x="140" y="76" font-family="{SANS}" font-size="28" font-weight="700" fill="{t["text"]}">{esc(p["title"])}</text>
+<text x="140" y="106" font-family="{SANS}" font-size="16" fill="{t["muted"]}">{esc(p["desc"])}</text>
 {''.join(chip_svg)}
 
 <text x="1160" y="106" text-anchor="end" font-family="{SANS}" font-size="82" font-weight="800" fill="{accent}" opacity="{t["big_number_opacity"]}">{index:02d}</text>
@@ -416,8 +416,8 @@ def stats_svg(t: dict, stats: dict) -> str:
         tile_svg.append(
             f'<rect x="{x}" y="66" width="264" height="82" rx="16" fill="{t["tile_fill"]}" stroke="{t["border"]}"/>'
             f'<circle cx="{x + 22}" cy="89" r="3.2" fill="{color}"/>'
-            f'<text x="{x + 34}" y="93" font-family="{SANS}" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="{t["muted"]}">{esc(label)}</text>'
-            f'<text x="{x + 20}" y="130" font-family="{SANS}" font-size="31" font-weight="800" fill="{t["text"]}">{esc(value)}</text>'
+            f'<text x="{x + 34}" y="93" font-family="{SANS}" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="{t["muted"]}">{esc(label)}</text>'
+            f'<text x="{x + 20}" y="130" font-family="{SANS}" font-size="33" font-weight="800" fill="{t["text"]}">{esc(value)}</text>'
         )
 
     bar_x, bar_y, bar_w, bar_h = 44, 192, 1112, 18
@@ -437,7 +437,7 @@ def stats_svg(t: dict, stats: dict) -> str:
         color = LANG_COLORS.get(name, LANG_COLORS["Other"])
         legend.append(
             f'<circle cx="{x + 4}" cy="228" r="4.2" fill="{color}"/>'
-            f'<text x="{x + 16}" y="232.5" font-family="{SANS}" font-size="12" fill="{t["muted"]}">{esc(name)} {pct}%</text>'
+            f'<text x="{x + 16}" y="232.5" font-family="{SANS}" font-size="13.5" fill="{t["muted"]}">{esc(name)} {pct}%</text>'
         )
 
     try:
@@ -473,15 +473,15 @@ def stats_svg(t: dict, stats: dict) -> str:
 </g>
 <rect x="0.6" y="0.6" width="1198.8" height="298.8" rx="25.4" fill="none" stroke="{t["border"]}"/>
 
-<text x="44" y="48" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="2.6" fill="{t["a1"]}">GITHUB // DASHBOARD</text>
-<text x="1156" y="48" text-anchor="end" font-family="{SANS}" font-size="10.5" fill="{t["muted"]}">обновлено {esc(display_date)}</text>
+<text x="44" y="48" font-family="{MONO}" font-size="13" font-weight="700" letter-spacing="2.6" fill="{t["a1"]}">GITHUB // DASHBOARD</text>
+<text x="1156" y="48" text-anchor="end" font-family="{SANS}" font-size="11" fill="{t["muted"]}">обновлено {esc(display_date)}</text>
 {''.join(tile_svg)}
 
-<text x="44" y="183" font-family="{SANS}" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="{t["muted"]}">LANGUAGES</text>
+<text x="44" y="183" font-family="{SANS}" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="{t["muted"]}">LANGUAGES</text>
 <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="9" fill="{t["tile_fill"]}" stroke="{t["border"]}"/>
 <g clip-path="url(#barclip)">{''.join(segments)}</g>
 {''.join(legend)}
-<text x="44" y="275" font-family="{SANS}" font-size="10" fill="{t["muted"]}" opacity="0.8">по байтам кода в публичных репозиториях</text>
+<text x="44" y="275" font-family="{SANS}" font-size="10.5" fill="{t["muted"]}" opacity="0.8">по байтам кода в публичных репозиториях</text>
 </svg>
 '''
 
@@ -531,6 +531,10 @@ def fetch_stats(user: str, token: str | None) -> dict:
     languages: dict[str, int] = {}
     for repo in repos:
         if repo.get("fork") or repo.get("archived"):
+            continue
+        # The README repository itself would otherwise inflate the Python share
+        # just because it contains this build script.
+        if str(repo.get("name", "")).lower() == user.lower():
             continue
         data = github_get(repo["languages_url"], token)
         if isinstance(data, dict):
