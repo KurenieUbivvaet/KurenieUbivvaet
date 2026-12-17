@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="GitHub stats">
+<title>GitHub dashboard — 8 repos, 3 stars, 2 followers</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F4F8FD"/>
+    <stop offset="1" stop-color="#E7F1FC"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#0891B2" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#7C3AED" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#0F172A" stroke-width="1"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="300" rx="26"/></clipPath>
+  <clipPath id="barclip"><rect x="44" y="192" width="1112" height="18" rx="9"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.04"/>
+  <circle cx="1120" cy="20" r="260" fill="url(#glow1)"/>
+  <circle cx="860" cy="320" r="250" fill="url(#glow2)"/>
+  <path d="M1120 26 H1150 V56" fill="none" stroke="#0891B2" stroke-width="2" opacity="0.45"/>
+</g>
+<rect x="0.6" y="0.6" width="1198.8" height="298.8" rx="25.4" fill="none" stroke="#D6E2F1"/>
+
+<text x="44" y="48" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.6" fill="#0891B2">GITHUB // DASHBOARD</text>
+<text x="1156" y="48" text-anchor="end" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#53627A">обновлено 17.12.2026</text>
+<rect x="44" y="66" width="264" height="82" rx="16" fill="#F7FAFF" stroke="#D6E2F1"/><circle cx="66" cy="89" r="3.2" fill="#0891B2"/><text x="78" y="93" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#53627A">PUBLIC REPOS</text><text x="64" y="130" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0B1220">8</text><rect x="324" y="66" width="264" height="82" rx="16" fill="#F7FAFF" stroke="#D6E2F1"/><circle cx="346" cy="89" r="3.2" fill="#D97706"/><text x="358" y="93" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#53627A">STARS</text><text x="344" y="130" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0B1220">3</text><rect x="604" y="66" width="264" height="82" rx="16" fill="#F7FAFF" stroke="#D6E2F1"/><circle cx="626" cy="89" r="3.2" fill="#DB2777"/><text x="638" y="93" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#53627A">FOLLOWERS</text><text x="624" y="130" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0B1220">2</text><rect x="884" y="66" width="264" height="82" rx="16" fill="#F7FAFF" stroke="#D6E2F1"/><circle cx="906" cy="89" r="3.2" fill="#059669"/><text x="918" y="93" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#53627A">SINCE</text><text x="904" y="130" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0B1220">2022</text>
+
+<text x="44" y="183" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#53627A">LANGUAGES</text>
+<rect x="44" y="192" width="1112" height="18" rx="9" fill="#F7FAFF" stroke="#D6E2F1"/>
+<g clip-path="url(#barclip)"><rect x="44.00" y="192" width="448.04" height="18" fill="#3572A5"/><rect x="492.04" y="192" width="372.24" height="18" fill="#178600"/><rect x="864.27" y="192" width="165.62" height="18" fill="#E34C26"/><rect x="1029.89" y="192" width="101.43" height="18" fill="#89E051"/><rect x="1131.32" y="192" width="24.68" height="18" fill="#00ADD8"/></g>
+<circle cx="48.0" cy="228" r="4.2" fill="#3572A5"/><text x="60.0" y="232.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#53627A">Python 40%</text><circle cx="270.4" cy="228" r="4.2" fill="#178600"/><text x="282.4" y="232.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#53627A">C# 33%</text><circle cx="492.8" cy="228" r="4.2" fill="#E34C26"/><text x="504.8" y="232.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#53627A">HTML/CSS/JS 15%</text><circle cx="715.2" cy="228" r="4.2" fill="#89E051"/><text x="727.2" y="232.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#53627A">Batch/PowerShell 9%</text><circle cx="937.6" cy="228" r="4.2" fill="#00ADD8"/><text x="949.6" y="232.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#53627A">Go 2%</text>
+<text x="44" y="275" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#53627A" opacity="0.8">по байтам кода в публичных репозиториях</text>
+</svg>
