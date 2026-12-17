@@ -408,7 +408,7 @@ def stats_svg(t: dict, stats: dict) -> str:
         ("PUBLIC REPOS", str(stats["repos"]), t["a1"]),
         ("STARS", str(stats["stars"]), t["amber"]),
         ("FOLLOWERS", str(stats["followers"]), t["pink"]),
-        ("SINCE", str(stats["since"]), t["a3"]),
+        ("GITHUB SINCE", str(stats["since"]), t["a3"]),
     ]
     tile_svg = []
     for i, (label, value, color) in enumerate(tiles):
