@@ -12,7 +12,7 @@ Python-разработчик с коммерческим опытом в шта
 
 `Python` · `FastAPI` · `Django` · `PostgreSQL` · `SQL` · `Redis` · `Celery` · `MongoDB` · `gRPC` · `REST API` · `WebSocket` · `JWT` · `Docker` · `GitLab CI/CD` · `Go` · `aiogram`
 
-## Коммерческие проекты
+## Проекты и самозанятость
 
 ### [LogicStack's](https://logicstacks.ru/) — студия разработки сайтов и Telegram-ботов
 
