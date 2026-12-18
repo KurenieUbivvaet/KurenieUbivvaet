@@ -2,15 +2,26 @@
 
 **Python-разработчик** · backend · интеграции · автоматизация
 
-Москва · открыт к предложениям в офисе или удалённо
+Москва · [logicstacks.ru](https://logicstacks.ru/) · открыт к предложениям в офисе или удалённо
 
-Разрабатываю внутренние сервисы и инструменты на Python: API, Telegram-боты, мониторинг и интеграции. Основной стек — FastAPI, PostgreSQL, gRPC/REST, Docker и GitLab CI/CD. Дополнительно работаю с Go.
+Python-разработчик с коммерческим опытом в штате и собственной практикой **LogicStack's** с 2023 года. Разрабатываю внутренние сервисы, API, сайты и Telegram-ботов, интегрирую с CRM и внешними сервисами. 15+ проектов сдано в срок.
+
+Основной стек — Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker и GitLab CI/CD. Дополнительно работаю с Go.
 
 ## Стек
 
-`Python` · `FastAPI` · `Django` · `PostgreSQL` · `MongoDB` · `gRPC` · `REST API` · `WebSocket` · `JWT` · `Docker` · `GitLab CI/CD` · `Go` · `aiogram`
+`Python` · `FastAPI` · `Django` · `PostgreSQL` · `Redis` · `Celery` · `MongoDB` · `gRPC` · `REST API` · `WebSocket` · `JWT` · `Docker` · `GitLab CI/CD` · `Go` · `aiogram`
 
-## Проекты
+## Коммерческие проекты
+
+### [LogicStack's](https://logicstacks.ru/) — студия разработки сайтов и Telegram-ботов
+
+Сайт студии с услугами, кейсами, ценами и публичной офертой. Работаю как самозанятый: от брифа и ТЗ до запуска и поддержки.
+
+- **[РРС](https://logicstacks.ru/rrsproject/)** — корпоративный сайт ремонтного предприятия: CMS, личный кабинет, галерея, новости, интеграция с Bitrix24. Django, PostgreSQL, Celery + Redis.
+- **[Carrozzeria](https://logicstacks.ru/carproject/)** — демо-проект автомобильного ателье: автосалон, детейлинг, автозвук. Next.js, адаптивный интерфейс.
+
+## Проекты на GitHub
 
 | Проект | Что это | Стек |
 |:--|:--|:--|
@@ -21,4 +32,5 @@
 ## Контакты
 
 - Telegram: [@dipsogood](https://t.me/dipsogood)
+- Сайт: [logicstacks.ru](https://logicstacks.ru/)
 - Email: [smdmisha@yandex.ru](mailto:smdmisha@yandex.ru)
