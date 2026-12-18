@@ -10,7 +10,7 @@ Python-разработчик с коммерческим опытом в шта
 
 ## Стек
 
-`Python` · `FastAPI` · `Django` · `PostgreSQL` · `Redis` · `Celery` · `MongoDB` · `gRPC` · `REST API` · `WebSocket` · `JWT` · `Docker` · `GitLab CI/CD` · `Go` · `aiogram`
+`Python` · `FastAPI` · `Django` · `PostgreSQL` · `SQL` · `Redis` · `Celery` · `MongoDB` · `gRPC` · `REST API` · `WebSocket` · `JWT` · `Docker` · `GitLab CI/CD` · `Go` · `aiogram`
 
 ## Коммерческие проекты
 
